@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_mhrx_ndc_update",
+  "source_file": "UpdateMHRx_NDC_send2.sas",
+  "source_blob_sha": "8fa85c7d0c0575394322c58bc83d735007cac387",
+  "source_commit": "ff20f05f770500f005366f275b082768fff22495",
+  "tier": "real_data",
+  "notes": "MHRN VDW NDC update pipeline: filters the unified NDC table for mental-health medications by generic/brand name (IN: operator on upcase/lowcase), restricts to oral formulations, dedups new NDCs against a prior-year list via PROC SQL NOT IN subquery, derives active_ingred with scan(), summarizes with PROC FREQ. External libname vdw.unifiedndc replaced with a 35-row mock table matching the documented column shape (ndc, generic, brand, fdb_route, rxn_dose_form); worklib prior-year list mocked with 3 NDCs to make the dedup a true difference. Author's filter logic, IN: lists, PROC SQL, scan() derivation, and PROC FREQ tables are verbatim from the source."
+}

@@ -1,0 +1,74 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA vdw_unifiedndc
+
+NOTE: Processing inline DATALINES (35 lines)
+
+NOTE: Read 35 rows from DATALINES.
+NOTE: Wrote vdw_unifiedndc (35 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library WORKLIB assigned path=..
+NOTE: DATA worklib.mhrn_ndc2011
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote worklib.mhrn_ndc2011 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=vdw_unifiedndc
+
+NOTE: PROC CONTENTS completed: 35 observations, 5 variables
+NOTE: DATA genericsearch
+
+
+NOTE: Read 35 rows from vdw_unifiedndc.
+NOTE: Wrote genericsearch (30 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA brandsearch
+
+
+NOTE: Read 35 rows from vdw_unifiedndc.
+NOTE: Wrote brandsearch (29 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA allMHdrugs
+
+
+NOTE: Read 30 rows from genericsearch.
+NOTE: Read 59 rows from brandsearch.
+NOTE: Wrote allMHdrugs (55 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=allMHdrugs
+
+NOTE: PROC CONTENTS completed: 55 observations, 5 variables
+NOTE: PROC SQL 
+
+NOTE: Table newndc created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_generic.spec.json
+NOTE: ODS plot written: freq_rxn_dose_form.spec.json
+NOTE: ODS plot written: freq_fdb_route.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA newndc_clean
+
+
+NOTE: Read 49 rows from newndc.
+NOTE: Wrote newndc_clean (49 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_active_ingred.spec.json
+NOTE: PROC FREQ statement used.

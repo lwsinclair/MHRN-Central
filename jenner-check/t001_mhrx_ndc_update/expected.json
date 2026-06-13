@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-13T09:10:31Z",
+  "_captured_run_id": "r_019ec03e60027601ae1a671984f73625",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote genericsearch (30 rows, 5 columns).",
+    "NOTE: Wrote brandsearch (29 rows, 5 columns).",
+    "NOTE: Wrote allMHdrugs (55 rows, 5 columns).",
+    "NOTE: Table newndc created.",
+    "NOTE: Wrote newndc_clean (49 rows, 6 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

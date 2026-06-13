@@ -1,0 +1,115 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: vdw_unifiedndc
+Observations:  35
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable       Type    Len  Format  Label
+---  -------------  ----  -----  ------  -------------
+  1  brand          Char    105          brand
+  2  fdb_route      Char     20          fdb_route
+  3  generic        Char    105          generic
+  4  ndc            Char     13          ndc
+  5  rxn_dose_form  Char     30          rxn_dose_form
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: allMHdrugs
+Observations:  55
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable       Type    Len  Format  Label
+---  -------------  ----  -----  ------  -------------
+  1  brand          Char    105          brand
+  2  fdb_route      Char     20          fdb_route
+  3  generic        Char    105          generic
+  4  ndc            Char     13          ndc
+  5  rxn_dose_form  Char     30          rxn_dose_form
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                              Cumulative    Cumulative
+generic             Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+ALPRAZOLAM                  2      4.08            2         4.08
+ARIPIPRAZOLE                2      4.08            4         8.16
+ATOMOXETINE                 2      4.08            6        12.24
+BUSPIRONE                   2      4.08            8        16.33
+CITALOPRAM                  2      4.08           10        20.41
+CLONAZEPAM                  2      4.08           12        24.49
+DIAZEPAM                    2      4.08           14        28.57
+DIVALPROEX                  2      4.08           16        32.65
+DULOXETINE                  2      4.08           18        36.73
+ESCITALOPRAM                2      4.08           20        40.82
+ESZOPICLONE                 2      4.08           22        44.90
+GABAPENTIN                  2      4.08           24        48.98
+LAMOTRIGINE                 2      4.08           26        53.06
+LISDEXAMFETAMINE            1      2.04           27        55.10
+LITHIUM                     2      4.08           29        59.18
+LORAZEPAM                   2      4.08           31        63.27
+METHYLPHENIDATE             2      4.08           33        67.35
+MIRTAZAPINE                 2      4.08           35        71.43
+OLANZAPINE                  2      4.08           37        75.51
+PAROXETINE                  2      4.08           39        79.59
+QUETIAPINE                  2      4.08           41        83.67
+RISPERIDONE                 2      4.08           43        87.76
+TOPIRAMATE                  2      4.08           45        91.84
+VENLAFAXINE                 2      4.08           47        95.92
+ZOLPIDEM                    2      4.08           49       100.00
+
+                                                           Cumulative    Cumulative
+rxn_dose_form                    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------------
+Delayed Release Oral Capsule             2      4.08            2         4.08
+Delayed Release Oral Tablet              2      4.08            4         8.16
+Extended Release Oral Capsule            2      4.08            6        12.24
+Extended Release Oral Tablet             4      8.16           10        20.41
+Oral Capsule                             5     10.20           15        30.61
+Oral Tablet                             34     69.39           49       100.00
+
+                                       Cumulative    Cumulative
+fdb_route    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+ORAL                49    100.00           49       100.00
+                                                   The FREQ Procedure
+
+                                              Cumulative    Cumulative
+active_ingred       Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+ALPRAZOLAM                  2      4.08            2         4.08
+ARIPIPRAZOLE                2      4.08            4         8.16
+ATOMOXETINE                 2      4.08            6        12.24
+BUSPIRONE                   2      4.08            8        16.33
+CITALOPRAM                  2      4.08           10        20.41
+CLONAZEPAM                  2      4.08           12        24.49
+DIAZEPAM                    2      4.08           14        28.57
+DIVALPROEX                  2      4.08           16        32.65
+DULOXETINE                  2      4.08           18        36.73
+ESCITALOPRAM                2      4.08           20        40.82
+ESZOPICLONE                 2      4.08           22        44.90
+GABAPENTIN                  2      4.08           24        48.98
+LAMOTRIGINE                 2      4.08           26        53.06
+LISDEXAMFETAMINE            1      2.04           27        55.10
+LITHIUM                     2      4.08           29        59.18
+LORAZEPAM                   2      4.08           31        63.27
+METHYLPHENIDATE             2      4.08           33        67.35
+MIRTAZAPINE                 2      4.08           35        71.43
+OLANZAPINE                  2      4.08           37        75.51
+PAROXETINE                  2      4.08           39        79.59
+QUETIAPINE                  2      4.08           41        83.67
+RISPERIDONE                 2      4.08           43        87.76
+TOPIRAMATE                  2      4.08           45        91.84
+VENLAFAXINE                 2      4.08           47        95.92
+ZOLPIDEM                    2      4.08           49       100.00
